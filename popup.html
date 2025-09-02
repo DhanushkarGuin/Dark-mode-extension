@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dark Mode Toggle</title>
+  <style>
+    body { font-family: sans-serif; width: 200px; padding: 10px; }
+    button { width: 100%; margin: 5px 0; padding: 8px; }
+  </style>
+</head>
+<body>
+  <h3>Dark Mode</h3>
+  <button id="toggleDark" 
+  style="
+    padding: 15px 30px;
+    font-size: 18px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    transition: 0.5s;
+    background: #1e1e1e;
+    cursor: pointer;
+    color: greenyellow;
+    box-shadow: 0 0 10px #363636, inset 0 0 10px #363636;
+  ">Toggle Dark Mode</button>
+  <button id="toggleWhitelist"
+  style="
+    padding: 15px 30px;
+    font-size: 18px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    transition: 0.5s;
+    background: #1e1e1e;
+    cursor: pointer;
+    color: greenyellow;
+    box-shadow: 0 0 10px #363636, inset 0 0 10px #363636;
+  ">Toggle Whitelist for Site</button>
+  <p id="status"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
